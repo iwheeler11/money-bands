@@ -1,13 +1,13 @@
 export const colors = {
-  bg: "#faf8f5",
-  surface: "#ffffff",
-  text: "#1c1b1a",
-  textMuted: "#8a857d",
-  border: "#ece8e1",
-  accent: "#b08968",
-  accentSoft: "#f3ebe2",
-  danger: "#c0563b",
-  white: "#ffffff",
+  bg: "#f4ebdd", // warm wheat
+  surface: "#fdf8f0", // soft cream card
+  text: "#3a2e23", // deep espresso
+  textMuted: "#9b8a74", // warm taupe
+  border: "#e6d9c3", // soft sand
+  accent: "#9c6f47", // rich caramel brown
+  accentSoft: "#ecdcc2", // light wheat
+  danger: "#b45a3c", // muted terracotta
+  white: "#fffaf3", // warm white for text on accent
 };
 
 export const spacing = {
@@ -19,7 +19,7 @@ export const spacing = {
 };
 
 export const radius = {
-  sm: 8,
-  md: 12,
-  lg: 18,
+  sm: 12,
+  md: 18,
+  lg: 28,
 };
